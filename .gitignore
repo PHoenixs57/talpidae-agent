@@ -1,0 +1,13 @@
+runtime/
+node_modules/
+local/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.docx
+*.xlsx
+public/image*.png
+public/species/image*-t.webp

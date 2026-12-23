@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "talpidae": {
+      "command": "node",
+      "args": ["C:/path/to/talpidae-agent/mcp.mjs"]
+    }
+  }
+}

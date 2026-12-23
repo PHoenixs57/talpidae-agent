@@ -1,0 +1,37 @@
+{
+  "Condylura cristata": [
+    {
+      "src": "/species/commons-condylura-cristata.webp",
+      "thumb": "/species/commons-condylura-cristata-t.webp",
+      "kind": "photo",
+      "view": "鼻与前足",
+      "caption": "星鼻鼹的星状鼻突与前足",
+      "credit": "U.S. National Park Service",
+      "source": "https://commons.wikimedia.org/wiki/File:Condylura.jpg",
+      "license": "公有领域"
+    }
+  ],
+  "Scapanus orarius": [
+    {
+      "src": "/species/inat-scapanus-orarius.webp",
+      "thumb": "/species/inat-scapanus-orarius-t.webp",
+      "kind": "photo",
+      "view": "外形",
+      "caption": "海岸鼹外形",
+      "credit": "Logan V (@logvbiology)",
+      "source": "https://www.inaturalist.org/observations/45945061",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "src": "/species/commons-scapanus-orarius.webp",
+      "thumb": "/species/commons-scapanus-orarius-t.webp",
+      "kind": "photo",
+      "view": "吻与前爪",
+      "caption": "海岸鼹的吻部与前爪",
+      "credit": "U.S. National Park Service",
+      "source": "https://commons.wikimedia.org/wiki/File:Coast_Mole_(Scapanus_orarius).jpeg",
+      "license": "公有领域"
+    }
+  ]
+}

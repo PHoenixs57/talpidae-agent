@@ -1,0 +1,1714 @@
+[
+  {
+    "name": "Condylura cristata",
+    "cn": "星鼻鼹",
+    "genus": "Condylura",
+    "genusCn": "星鼻鼹属",
+    "sheetRow": 6,
+    "origin": "sheet",
+    "mdd": "1004300",
+    "commonName": "Star-nosed Mole",
+    "typeLocality": "\"Pennsylvania,\" USA.",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "states": [
+      "CT",
+      "DE",
+      "FL",
+      "GA",
+      "IN",
+      "KY",
+      "MA",
+      "MD",
+      "ME",
+      "MI",
+      "MN",
+      "NC",
+      "ND",
+      "NH",
+      "NJ",
+      "NY",
+      "OH",
+      "PA",
+      "RI",
+      "SC",
+      "TN",
+      "VA",
+      "VT",
+      "WI",
+      "WV"
+    ],
+    "typeSpecimen": "",
+    "authority": "Linnaeus, 1758",
+    "originalLink": "https://www.biodiversitylibrary.org/page/25033864",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Condylura cristata",
+      "body": 115.65,
+      "weight": 48.15
+    }
+  },
+  {
+    "name": "Desmana moschata",
+    "cn": "俄罗斯麝鼹",
+    "genus": "Desmana",
+    "genusCn": "麝鼹属",
+    "sheetRow": 7,
+    "origin": "sheet",
+    "mdd": "1004308",
+    "commonName": "Russian Desman",
+    "typeLocality": "\"Russia.\"",
+    "countries": [
+      "Kazakhstan",
+      "Russia",
+      "Ukraine"
+    ],
+    "typeSpecimen": "",
+    "authority": "Linnaeus, 1758",
+    "originalLink": "https://www.biodiversitylibrary.org/page/25033870",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Desmana moschata",
+      "body": 203.1,
+      "weight": 427.64
+    }
+  },
+  {
+    "name": "Dymecodon pilirostris",
+    "cn": "毛吻鼩鼹",
+    "genus": "Dymecodon",
+    "genusCn": "毛吻鼩鼹属",
+    "sheetRow": 8,
+    "origin": "sheet",
+    "mdd": "1004348",
+    "commonName": "True's Shrew Mole",
+    "typeLocality": "\"Yenosima [= Enoshima], at the mouth of the Bay Yeddo [= Tokyo Bay],\" Honshu, Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "USNM:MAMM:15291 (= USNM:MAMM:A22139)",
+    "authority": "F. W. True, 1886",
+    "originalLink": "https://www.biodiversitylibrary.org/page/7600858",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Dymecodon pilirostris",
+      "body": 65.87,
+      "weight": 15.46
+    }
+  },
+  {
+    "name": "Euroscaptor grandis",
+    "cn": "大长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 9,
+    "origin": "sheet",
+    "mdd": "1004312",
+    "commonName": "Greater Chinese Mole",
+    "typeLocality": "\"Mount Omei [= Mount Emei], Sichuan, China, at an altitude of 5000 feet [= 1524 m].\"",
+    "countries": [
+      "China",
+      "Myanmar?"
+    ],
+    "typeSpecimen": "USNM:MAMM:255370",
+    "authority": "G. S. Miller, 1940",
+    "originalLink": "https://doi.org/10.2307/1374883",
+    "aliases": [
+      "宽齿鼹"
+    ]
+  },
+  {
+    "name": "Euroscaptor klossi",
+    "cn": "克洛斯长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 10,
+    "origin": "sheet",
+    "mdd": "1004313",
+    "commonName": "Kloss's Mole",
+    "typeLocality": "\"Hue Nya Pla, 10 miles [= 16 km] N.W. of Raheng, [Thailand]. Altitude 2500 feet [= 762 m].\"",
+    "countries": [
+      "Laos",
+      "Thailand"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1928.5.3.1",
+    "authority": "O. Thomas, 1929",
+    "originalLink": "https://doi.org/10.1080/00222932908672961",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor kuznetsovi",
+    "cn": "库兹涅佐夫长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 11,
+    "origin": "sheet",
+    "mdd": "1004314",
+    "commonName": "Kuznetsov's Mole",
+    "typeLocality": "\"VIETNAM, Vinh Phuc Province, vicinity of Tam Dao, 21°27'06\"N, 105°38'09\"E, altitude 750 m a.s.l.\"",
+    "countries": [
+      "China",
+      "Vietnam"
+    ],
+    "typeSpecimen": "ZIN 101531",
+    "authority": "Zemlemerova, Bannikova, Lebedev, Rozhnov, & Abramov, 2016",
+    "originalLink": "https://doi.org/10.31610/trudyzin/2016.320.2.193",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor longirostris",
+    "cn": "长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 12,
+    "origin": "sheet",
+    "mdd": "1004315",
+    "commonName": "Long-nosed Mole",
+    "typeLocality": "Moupin (= Baoxing), Sichuan, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "MNHN-ZM-MO-1870-15 (= MNHN:type:251) (= MNHN-ZM-AC-A7078) (= MNHN \"210\"), MNHN-ZM-MO-1870-18 (= MNHN:type:251a) (= MNHN \"213\"), MNHN-ZM-MO-1870-19 (= MNHN:type:251b) (= MNHN \"214\"), MNHN-ZM-MO-1870-19bis (= MNHN:type:251c) (= MNHN \"215\")",
+    "authority": "A. Milne-Edwards, 1870",
+    "originalLink": "https://www.biodiversitylibrary.org/page/3703545",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor malayanus",
+    "cn": "马来长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 13,
+    "origin": "sheet",
+    "mdd": "1004316",
+    "commonName": "Malaysian Mole",
+    "typeLocality": "Kuala Terla Tea Estate, Cameron Highlands, Pahang, Peninsular Malaysia, Malaysia.",
+    "countries": [
+      "Malaysia"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1947.1418",
+    "authority": "Chasen, 1940",
+    "originalLink": "http://rmbr.nus.edu.sg/rbz/biblio/15/15brmiii-209.pdf",
+    "aliases": [
+      "Euroscaptor malayana"
+    ]
+  },
+  {
+    "name": "Euroscaptor micrurus",
+    "cn": "喜马拉雅长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 14,
+    "origin": "sheet",
+    "mdd": "1004317",
+    "commonName": "Himalayan Mole",
+    "typeLocality": "\"Valley of Nepal.\"",
+    "countries": [
+      "Bhutan",
+      "China",
+      "India",
+      "Nepal"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1843.1.12.80",
+    "authority": "B. H. Hodgson, 1841",
+    "originalLink": "https://www.biodiversitylibrary.org/page/37126987",
+    "aliases": [
+      "Euroscaptor micrura"
+    ],
+    "pantheria": {
+      "taxon": "Euroscaptor micrura",
+      "body": 122.0,
+      "weight": 60.46
+    }
+  },
+  {
+    "name": "Euroscaptor orlovi",
+    "cn": "奥尔洛夫长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 15,
+    "origin": "sheet",
+    "mdd": "1004319",
+    "commonName": "Orlov's Mole",
+    "typeLocality": "\"VIETNAM, Lao Cai Province, 6 km W of Sa Pa, north slope of Fansipan Mt. area, near Tram Ton forest station, 22°21'N, 103°46'E, altitude 2000 m a.s.l.\"",
+    "countries": [
+      "China",
+      "Laos",
+      "Vietnam"
+    ],
+    "typeSpecimen": "ZIN 96318",
+    "authority": "Zemlemerova, Bannikova, Lebedev, Rozhnov, & Abramov, 2016",
+    "originalLink": "https://doi.org/10.31610/trudyzin/2016.320.2.193",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor parvidens",
+    "cn": "小齿长吻鼹",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 16,
+    "origin": "sheet",
+    "mdd": "1004320",
+    "commonName": "Small-toothed Mole",
+    "typeLocality": "\"agricultural station Blao, ‘Délégation de Djynrinh', near the upper Donai River, Annam, French Indo China [= Di Linh, Lam Dong Province, Vietnam].\"",
+    "countries": [
+      "Vietnam"
+    ],
+    "typeSpecimen": "USNM:MAMM:258342",
+    "authority": "G. S. Miller, 1940",
+    "originalLink": "https://doi.org/10.2307/1374977",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor sp1",
+    "cn": "未定种",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": 17,
+    "origin": "sheet",
+    "provisional": true
+  },
+  {
+    "name": "Galemys pyrenaicus",
+    "cn": "比利牛斯麝鼹",
+    "genus": "Galemys",
+    "genusCn": "小麝鼹属",
+    "sheetRow": 18,
+    "origin": "sheet",
+    "mdd": "1004309",
+    "commonName": "Pyrenean Desman",
+    "typeLocality": "\"centrale de Tarbes,\" Pyrenees, France.",
+    "countries": [
+      "France",
+      "Portugal",
+      "Spain"
+    ],
+    "typeSpecimen": "MNHN-ZM-2011-15 (= MNHN:type:254) (= MNHN \"180\")",
+    "authority": "É. Geoffroy Saint-Hilaire, 1811",
+    "originalLink": "https://www.biodiversitylibrary.org/page/29406990",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Galemys pyrenaicus",
+      "body": 125.0,
+      "weight": 60.17
+    }
+  },
+  {
+    "name": "Mogera etigo",
+    "cn": "越后缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 19,
+    "origin": "sheet",
+    "mdd": "1004322",
+    "commonName": "Echigo Mole",
+    "typeLocality": "Inugaeshi-shinden, Shirone-shi, Echigo Plain, Niigata Prefecture, Honshu, Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "NSMT-M 29390",
+    "authority": "Yoshiyuki & Imaizumi, 1991",
+    "originalLink": "https://www.kahaku.go.jp/research/publication/zoology/download/17_2/BNSM170204.pdf",
+    "aliases": []
+  },
+  {
+    "name": "Mogera hainana",
+    "cn": "海南缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 20,
+    "origin": "sheet",
+    "mdd": "1006636",
+    "commonName": "Hainan Mole",
+    "typeLocality": "\"Mount Wuchi,\" Hainan, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1910.4.25.4",
+    "authority": "O. Thomas, 1910",
+    "originalLink": "https://www.biodiversitylibrary.org/page/16094972",
+    "aliases": []
+  },
+  {
+    "name": "Mogera imaizumii",
+    "cn": "小缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 21,
+    "origin": "sheet",
+    "mdd": "1004323",
+    "commonName": "Small Japanese Mole",
+    "typeLocality": "Shiobara, Tochigi Prefecture, Honshu, Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "untraced (number not known)",
+    "authority": "Kuroda, 1957",
+    "originalLink": "https://www.jstage.jst.go.jp/article/jmammsocjapan1952/1/4/1_4_74/_pdf/-char/en",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Mogera imaizumii",
+      "body": 140.0,
+      "weight": 65.53
+    }
+  },
+  {
+    "name": "Mogera insularis",
+    "cn": "台湾缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 22,
+    "origin": "sheet",
+    "mdd": "1004324",
+    "commonName": "Formosan Mole",
+    "typeLocality": "\"Island of Formosa (China)\" (= Taiwan).",
+    "countries": [
+      "Taiwan"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1862.12.24.19, RMNH.MAM.28701, RMNH.MAM.28702",
+    "authority": "Swinhoe, 1863",
+    "originalLink": "https://www.biodiversitylibrary.org/page/31577400",
+    "aliases": []
+  },
+  {
+    "name": "Mogera kanoana",
+    "cn": "鹿野缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 23,
+    "origin": "sheet",
+    "mdd": "1004325",
+    "commonName": "Kano's Mole",
+    "typeLocality": "Tatachia, Yushan National Park, Nantou Province, Taiwan.",
+    "countries": [
+      "Taiwan"
+    ],
+    "typeSpecimen": "NMNS 009312",
+    "authority": "Kawada, Shinohara, Kobayashi, M. Harada, Oda, & Lin Liangkong, 2007",
+    "originalLink": "https://doi.org/10.1017/S1477200006002271",
+    "aliases": []
+  },
+  {
+    "name": "Mogera latouchei",
+    "cn": "华南缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 24,
+    "origin": "sheet",
+    "mdd": "1004326",
+    "commonName": "La Touche's Mole",
+    "typeLocality": "Kuatun, Fukien (= Fujian), China.",
+    "countries": [
+      "China",
+      "Vietnam",
+      "Laos?"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1898.8.17.1",
+    "authority": "O. Thomas, 1907",
+    "originalLink": "https://www.biodiversitylibrary.org/page/31578803",
+    "aliases": []
+  },
+  {
+    "name": "Mogera robusta",
+    "cn": "乌苏里缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 25,
+    "origin": "sheet",
+    "mdd": "1004327",
+    "commonName": "Ussuri Mole",
+    "typeLocality": "Vladivostok, Eastern Siberia.",
+    "countries": [
+      "China",
+      "North Korea",
+      "Russia",
+      "South Korea"
+    ],
+    "typeSpecimen": "ZMB 15084",
+    "authority": "Nehring, 1891",
+    "originalLink": "https://www.biodiversitylibrary.org/page/8789604",
+    "aliases": []
+  },
+  {
+    "name": "Mogera tokudae",
+    "cn": "佐渡缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 26,
+    "origin": "sheet",
+    "mdd": "1004328",
+    "commonName": "Sado Mole",
+    "typeLocality": "Sado Island, Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "Kuroda collection 379",
+    "authority": "Kuroda, 1940",
+    "originalLink": "",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Mogera tokudae",
+      "body": 167.5,
+      "weight": 133.48
+    }
+  },
+  {
+    "name": "Mogera wogura",
+    "cn": "日本缺齿鼹",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": 27,
+    "origin": "sheet",
+    "mdd": "1004330",
+    "commonName": "Large Japanese Mole",
+    "typeLocality": "Japan. Restricted by O. Thomas in 1905 to \"Yokohama,\" but H. Abe in 1995 considered it \"probably … Nagasaki Prefecture or somewhere else where small-bodied moles are found in west or south Kyushu.\"",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "RMNH.MAM.16249",
+    "authority": "Temminck, 1843",
+    "originalLink": "https://www.biodiversitylibrary.org/page/53607652",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Mogera wogura",
+      "body": 150.0,
+      "weight": 96.88
+    }
+  },
+  {
+    "name": "Neurotrichus gibbsii",
+    "cn": "美洲鼩鼹",
+    "genus": "Neurotrichus",
+    "genusCn": "美洲鼩鼹属",
+    "sheetRow": 28,
+    "origin": "sheet",
+    "mdd": "1004310",
+    "commonName": "American Shrew Mole",
+    "typeLocality": "\"White River, Cascade Mountains, W. T. [= Washington Territory],\" Washington, USA.",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "states": [
+      "CA",
+      "OR",
+      "WA"
+    ],
+    "typeSpecimen": "USNM:MAMM:662 (= USNM:MAMM:A1843)",
+    "authority": "S. F. Baird, 1857",
+    "originalLink": "https://www.biodiversitylibrary.org/page/58487628",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Neurotrichus gibbsii",
+      "body": 78.76,
+      "weight": 9.56
+    }
+  },
+  {
+    "name": "Oreoscaptor mizura",
+    "cn": "日本山鼹",
+    "genus": "Oreoscaptor",
+    "genusCn": "山鼹属",
+    "sheetRow": 29,
+    "origin": "sheet",
+    "mdd": "1004331",
+    "commonName": "Japanese Mountain Mole",
+    "typeLocality": "\"in the neighbourhood of Yokohama,\" Honshu, Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1880.3.20.17",
+    "authority": "A. Günther, 1880",
+    "originalLink": "https://www.biodiversitylibrary.org/page/28522617",
+    "aliases": [
+      "Euroscaptor mizura"
+    ],
+    "pantheria": {
+      "taxon": "Euroscaptor mizura",
+      "body": 90.89,
+      "weight": 25.05
+    }
+  },
+  {
+    "name": "Parascalops breweri",
+    "cn": "毛尾鼹",
+    "genus": "Parascalops",
+    "genusCn": "毛尾鼹属",
+    "sheetRow": 30,
+    "origin": "sheet",
+    "mdd": "1004301",
+    "commonName": "Hairy-tailed Mole",
+    "typeLocality": "\"Martha's Vineyard, an Island on the coast of New England,\" Massachusetts, USA.",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "states": [
+      "CT",
+      "GA",
+      "KY",
+      "MA",
+      "MD",
+      "ME",
+      "NC",
+      "NH",
+      "NJ",
+      "NY",
+      "OH",
+      "PA",
+      "SC",
+      "TN",
+      "VA",
+      "VT",
+      "WV"
+    ],
+    "typeSpecimen": "lost (number not known)",
+    "authority": "Bachman, 1842",
+    "originalLink": "https://www.biodiversitylibrary.org/page/5362943",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Parascalops breweri",
+      "body": 127.05,
+      "weight": 51.11
+    }
+  },
+  {
+    "name": "Parascaptor leucura",
+    "cn": "白尾鼹",
+    "genus": "Parascaptor",
+    "genusCn": "白尾鼹属",
+    "sheetRow": 31,
+    "origin": "sheet",
+    "mdd": "1004332",
+    "commonName": "White-tailed Mole",
+    "typeLocality": "\"Cherra Punji [= Cherrapunji] (N. Of Sylhet),\" Khasi Hills, Meghalaya, India.",
+    "countries": [
+      "Bangladesh",
+      "China",
+      "India",
+      "Myanmar",
+      "Laos?"
+    ],
+    "typeSpecimen": "ZSI 15555",
+    "authority": "E. Blyth, 1850",
+    "originalLink": "https://www.biodiversitylibrary.org/page/40128924",
+    "aliases": [
+      "Parascaptor leucurus"
+    ]
+  },
+  {
+    "name": "Parascaptor sp1",
+    "cn": "未定种",
+    "genus": "Parascaptor",
+    "genusCn": "白尾鼹属",
+    "sheetRow": 32,
+    "origin": "sheet",
+    "provisional": true
+  },
+  {
+    "name": "Parascaptor sp2",
+    "cn": "未定种",
+    "genus": "Parascaptor",
+    "genusCn": "白尾鼹属",
+    "sheetRow": 33,
+    "origin": "sheet",
+    "provisional": true
+  },
+  {
+    "name": "Scalopus aquaticus",
+    "cn": "东美鼹",
+    "genus": "Scalopus",
+    "genusCn": "东美鼹属",
+    "sheetRow": 34,
+    "origin": "sheet",
+    "mdd": "1004302",
+    "commonName": "Eastern Mole",
+    "typeLocality": "\"America.\" Restricted by H. H. T. Jackson in 1915 to \"Philadelphia, Pennsylvania,\" USA.",
+    "countries": [
+      "Canada",
+      "Mexico",
+      "United States"
+    ],
+    "states": [
+      "AL",
+      "AR",
+      "CO",
+      "CT",
+      "DE",
+      "FL",
+      "GA",
+      "IA",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "MI",
+      "MN",
+      "MO",
+      "MS",
+      "NC",
+      "NE",
+      "NJ",
+      "NY",
+      "OH",
+      "OK",
+      "PA",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "VA",
+      "WI",
+      "WV",
+      "WY"
+    ],
+    "typeSpecimen": "untraced (number not known)",
+    "authority": "Linnaeus, 1758",
+    "originalLink": "https://www.biodiversitylibrary.org/page/25033864",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Scalopus aquaticus",
+      "body": 125.21,
+      "weight": 87.15
+    }
+  },
+  {
+    "name": "Scapanulus oweni",
+    "cn": "甘肃鼹",
+    "genus": "Scapanulus",
+    "genusCn": "甘肃鼹属",
+    "sheetRow": 35,
+    "origin": "sheet",
+    "mdd": "1004303",
+    "commonName": "Gansu Mole",
+    "typeLocality": "\"23 miles [= 37 km] S.E. of Tao-chou. 9000' [= 2743 m],\" Gansu, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1912.8.5.2",
+    "authority": "O. Thomas, 1912",
+    "originalLink": "https://www.biodiversitylibrary.org/page/18640468",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Scapanulus oweni",
+      "body": 89.34
+    }
+  },
+  {
+    "name": "Scapanus latimanus",
+    "cn": "宽足鼹",
+    "genus": "Scapanus",
+    "genusCn": "美洲鼹属",
+    "sheetRow": 36,
+    "origin": "sheet",
+    "mdd": "1004305",
+    "commonName": "Northern Broad-footed Mole",
+    "typeLocality": "\"some part of Mexico.\" Corrected by W. H. Osgood in 1907 to \"Santa Clara,\" Santa Clara County, California, USA.",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "CA",
+      "NV",
+      "OR"
+    ],
+    "typeSpecimen": "ZMB 712",
+    "authority": "Bachman, 1842",
+    "originalLink": "https://www.biodiversitylibrary.org/page/5362941",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Scapanus latimanus",
+      "body": 142.31,
+      "weight": 62.46
+    }
+  },
+  {
+    "name": "Scapanus occultus",
+    "cn": "南加州鼹",
+    "genus": "Scapanus",
+    "genusCn": "美洲鼹属",
+    "sheetRow": 37,
+    "origin": "sheet",
+    "mdd": "1006560",
+    "commonName": "Southern Broad-footed Mole",
+    "typeLocality": "\"Santa Ana Cañon at 400 feet altitude, Orange County, California,\" USA.",
+    "countries": [
+      "Mexico",
+      "United States"
+    ],
+    "states": [
+      "CA"
+    ],
+    "typeSpecimen": "MVZ:Mamm:2369",
+    "authority": "J. Grinnell & Swarth, 1912",
+    "originalLink": "https://www.biodiversitylibrary.org/page/29435070",
+    "aliases": []
+  },
+  {
+    "name": "Scapanus orarius",
+    "cn": "海岸鼹",
+    "genus": "Scapanus",
+    "genusCn": "美洲鼹属",
+    "sheetRow": 38,
+    "origin": "sheet",
+    "mdd": "1004306",
+    "commonName": "Coast Mole",
+    "typeLocality": "\"Shoalwater Bay,\" Pacific County, Washington, USA.",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "states": [
+      "CA",
+      "ID",
+      "OR",
+      "WA"
+    ],
+    "typeSpecimen": "USNM:MAMM:1381 (= USNM:MAMM:A37434)",
+    "authority": "F. W. True, 1896",
+    "originalLink": "https://www.biodiversitylibrary.org/page/7294832",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Scapanus orarius",
+      "body": 123.44,
+      "weight": 62.13
+    }
+  },
+  {
+    "name": "Scapanus townsendii",
+    "cn": "汤氏鼹",
+    "genus": "Scapanus",
+    "genusCn": "美洲鼹属",
+    "sheetRow": 39,
+    "origin": "sheet",
+    "mdd": "1004307",
+    "commonName": "Townsend's Mole",
+    "typeLocality": "vicinity of Vancouver, Clark County, Washington, USA.",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "states": [
+      "CA",
+      "OR",
+      "WA"
+    ],
+    "typeSpecimen": "ANSP 450",
+    "authority": "Bachman, 1839",
+    "originalLink": "https://www.biodiversitylibrary.org/page/24623028",
+    "aliases": []
+  },
+  {
+    "name": "Scaptochirus moschatus",
+    "cn": "短面鼹",
+    "genus": "Scaptochirus",
+    "genusCn": "短面鼹属",
+    "sheetRow": 40,
+    "origin": "sheet",
+    "mdd": "1004333",
+    "commonName": "Short-faced Mole",
+    "typeLocality": "\"En Mongolie.\" Restricted by O. Thomas in 1910 to \"Swanhwafu, 100 mi [= 161 km] NW of Peking, China.\"",
+    "countries": [
+      "China",
+      "Mongolia?"
+    ],
+    "typeSpecimen": "MNHN-ZM-MO-1867-259 (= MNHN:type:253)",
+    "authority": "A. Milne-Edwards, 1867",
+    "originalLink": "https://www.biodiversitylibrary.org/page/29127046",
+    "aliases": []
+  },
+  {
+    "name": "Scaptonyx affinis",
+    "cn": "德钦长尾鼹",
+    "genus": "Scaptonyx",
+    "genusCn": "长尾鼹属",
+    "sheetRow": 41,
+    "origin": "sheet",
+    "mdd": "1006928",
+    "commonName": "Southern Long-tailed Mole",
+    "typeLocality": "\"12 miles S.E. of A-tun-tsi. 13,500' [Quzonggong]\", Deqin County, NW Yunnan, China.",
+    "countries": [
+      "China",
+      "Vietnam"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1912.3.18.1",
+    "authority": "O. Thomas, 1912",
+    "originalLink": "https://www.biodiversitylibrary.org/page/18639271",
+    "aliases": []
+  },
+  {
+    "name": "Scaptonyx fusicauda",
+    "cn": "长尾鼹",
+    "genus": "Scaptonyx",
+    "genusCn": "长尾鼹属",
+    "sheetRow": 42,
+    "origin": "sheet",
+    "mdd": "1004311",
+    "commonName": "Northern Long-tailed Mole",
+    "typeLocality": "\"frontières du Kokonoor [= border of Qinghai],\" China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "MNHN-ZM-MO-1871-87a (= MNHN:type:257) (= MNHN \"184\")",
+    "authority": "A. Milne-Edwards in A. David, 1871",
+    "originalLink": "https://www.biodiversitylibrary.org/page/13954607",
+    "aliases": [
+      "Scaptonyx fusicaudus"
+    ]
+  },
+  {
+    "name": "Scaptonyx wangi",
+    "cn": "高黎贡长尾鼹",
+    "genus": "Scaptonyx",
+    "genusCn": "长尾鼹属",
+    "sheetRow": 43,
+    "origin": "sheet",
+    "mdd": "1006929",
+    "commonName": "Wang's Long-tailed Mole",
+    "typeLocality": "\"Closed coniferous forest outside the east entrance of the Dulongjiang Tunnel (27.806° N, 98.459° E, 3 092 m.a.s.l.) on the road from Gongshan County to Dulongjiang Township, Nujiang Lisu Autonomous Prefecture, Yunnan Province, China.\"",
+    "countries": [
+      "China",
+      "Myanmar"
+    ],
+    "typeSpecimen": "KIZ 042771",
+    "authority": "Song Wenyu & Jiang Xuelong in Song Wenyu, Chen Zhongzheng, Li Quan, Hu Wenhao, Zhou Hongwei, Xie Mengru, Li Xueyou, & Jiang Xuelong, 2025",
+    "originalLink": "https://doi.org/10.1093/jmammal/gyae142",
+    "aliases": []
+  },
+  {
+    "name": "Talpa altaica",
+    "cn": "阿尔泰鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 44,
+    "origin": "sheet",
+    "mdd": "1004334",
+    "commonName": "Altai Mole",
+    "typeLocality": "Valley of Tourak, Altai Mountain, Siberia Russian.",
+    "countries": [
+      "Kazakhstan",
+      "Mongolia",
+      "Russia"
+    ],
+    "typeSpecimen": "",
+    "authority": "Nikol'skiy, 1883",
+    "originalLink": "https://books.google.com/books?id=0caq3uu7J04C&pg=RA6-PA165",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa altaica",
+      "body": 169.5
+    }
+  },
+  {
+    "name": "Talpa aquitania",
+    "cn": "阿基坦鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 45,
+    "origin": "sheet",
+    "mdd": "1004335",
+    "commonName": "Aquitanian Mole",
+    "typeLocality": "\"Saint-Benoît, [France], 46.546°N-0.348°W.\"",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "typeSpecimen": "MNHN-ZM-2016-471",
+    "authority": "Nicolas, Martínez-Vargas, & Hugot, 2017",
+    "originalLink": "https://doi.org/10.1515/mammalia-2017-0057",
+    "aliases": []
+  },
+  {
+    "name": "Talpa caeca",
+    "cn": "盲鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 46,
+    "origin": "sheet",
+    "mdd": "1004336",
+    "commonName": "Blind Mole",
+    "typeLocality": "Pisa, Italy.",
+    "countries": [
+      "Albania",
+      "Bosnia and Herzegovina",
+      "Croatia",
+      "France",
+      "Greece",
+      "Italy",
+      "Kosovo",
+      "Montenegro",
+      "North Macedonia",
+      "Switzerland"
+    ],
+    "typeSpecimen": "",
+    "authority": "Savi, 1822",
+    "originalLink": "https://books.google.com/books?id=Smw3AAAAMAAJ&pg=PA265",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa caeca",
+      "body": 120.0,
+      "weight": 71.08
+    }
+  },
+  {
+    "name": "Talpa europaea",
+    "cn": "欧洲鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 47,
+    "origin": "sheet",
+    "mdd": "1004339",
+    "commonName": "European Mole",
+    "typeLocality": "\"Europe.\" Restricted by J. R. Ellerman and T. C. S Morrison-Scott in 1951 to \"Engelholm, Kristianstad, Sweden.\"",
+    "countries": [
+      "Albania",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Bosnia and Herzegovina",
+      "Bulgaria",
+      "Croatia",
+      "Czech Republic",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Kosovo",
+      "Latvia",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Moldova",
+      "Montenegro",
+      "Netherlands",
+      "North Macedonia",
+      "Poland",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "Slovakia",
+      "Slovenia",
+      "Sweden",
+      "Switzerland",
+      "Turkey",
+      "Ukraine",
+      "United Kingdom"
+    ],
+    "typeSpecimen": "LinnMus type #115",
+    "authority": "Linnaeus, 1758",
+    "originalLink": "https://www.biodiversitylibrary.org/page/25033863",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa europaea",
+      "body": 129.99,
+      "weight": 87.53
+    }
+  },
+  {
+    "name": "Talpa levantis",
+    "cn": "黎凡特鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 48,
+    "origin": "sheet",
+    "mdd": "1004340",
+    "commonName": "Levant Mole",
+    "typeLocality": "\"Scalita [= Antidere], S. of Trebizond [= Trabzon],\" Turkey.",
+    "countries": [
+      "Turkey"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1906.3.6.5",
+    "authority": "O. Thomas, 1906",
+    "originalLink": "https://www.biodiversitylibrary.org/page/19245634",
+    "aliases": []
+  },
+  {
+    "name": "Talpa romana",
+    "cn": "罗马鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 49,
+    "origin": "sheet",
+    "mdd": "1004344",
+    "commonName": "Roman Mole",
+    "typeLocality": "\"Ostia,\" near Rome, Italy.",
+    "countries": [
+      "Italy"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1901.1.2.8",
+    "authority": "O. Thomas, 1902",
+    "originalLink": "https://www.biodiversitylibrary.org/page/19339325",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa romana",
+      "body": 145.45,
+      "weight": 92.5
+    }
+  },
+  {
+    "name": "Talpa streeti",
+    "cn": "斯特里特鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 50,
+    "origin": "sheet",
+    "mdd": "1006808",
+    "commonName": "Street's Mole",
+    "typeLocality": "Hezer Darrak, Kurdistan Province, north-western Iran (35x25'N, 47x07'E).",
+    "countries": [
+      "Iran"
+    ],
+    "typeSpecimen": "FMNH:Mamm:96424",
+    "authority": "D. M. Lay, 1965",
+    "originalLink": "https://www.biodiversitylibrary.org/page/2761790",
+    "aliases": [
+      "Talpa streetorum"
+    ]
+  },
+  {
+    "name": "Talpa talyschensis",
+    "cn": "塔利什鼹",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": 51,
+    "origin": "sheet",
+    "mdd": "1004346",
+    "commonName": "Talysch Mole",
+    "typeLocality": "Talysch Mountains, Azerbaijan.",
+    "countries": [
+      "Azerbaijan",
+      "Iran"
+    ],
+    "typeSpecimen": "ZIN S. 31406",
+    "authority": "Vereshchagin, 1945",
+    "originalLink": "",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus andersoni",
+    "cn": "安德森鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": 52,
+    "origin": "sheet",
+    "mdd": "1004351",
+    "commonName": "Anderson's Shrew Mole",
+    "typeLocality": "\"Omi-san [= Mount Emei],\" Sichuan, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1911.2.1.25",
+    "authority": "O. Thomas, 1911",
+    "originalLink": "https://www.biodiversitylibrary.org/page/31571017",
+    "aliases": [
+      "峨眉鼩鼹"
+    ]
+  },
+  {
+    "name": "Uropsilus gracilis",
+    "cn": "细鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": 53,
+    "origin": "sheet",
+    "mdd": "1004353",
+    "commonName": "Gracile Shrew Mole",
+    "typeLocality": "\"Chin-fu-san [= Mount Jinfo],\" near Nan-chwan (= Nanchuan), Chongqing, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1911.9.8.13",
+    "authority": "O. Thomas, 1911",
+    "originalLink": "https://www.biodiversitylibrary.org/page/31571017",
+    "aliases": [
+      "长吻鼩鼹"
+    ]
+  },
+  {
+    "name": "Uropsilus investigator",
+    "cn": "滇鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": 54,
+    "origin": "sheet",
+    "mdd": "1004354",
+    "commonName": "Inquisitive Shrew Mole",
+    "typeLocality": "\"Kui-chiang-Salween divide at 28° N. Alt. 11,000' [= 3353 m],\" Yunnan, China.",
+    "countries": [
+      "China",
+      "Myanmar?"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1922.9.1.16",
+    "authority": "O. Thomas, 1922",
+    "originalLink": "https://www.biodiversitylibrary.org/page/24253277",
+    "aliases": [
+      "贡山鼩鼹"
+    ]
+  },
+  {
+    "name": "Uropsilus nivatus",
+    "cn": "雪鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": 55,
+    "origin": "sheet",
+    "mdd": "1004355",
+    "commonName": "Snow Mountain Shrew Mole",
+    "typeLocality": "\"Ssu-shan [= Snow Mountain], Li-chiang [= Lijiang Range], western Yunnan, 12,000 feet [= 3658 m] altitude,\" China.",
+    "countries": [
+      "China",
+      "Myanmar?"
+    ],
+    "typeSpecimen": "AMNH M-44352",
+    "authority": "G. M. Allen, 1923",
+    "originalLink": "https://www.biodiversitylibrary.org/item/170442",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus soricipes",
+    "cn": "鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": 56,
+    "origin": "sheet",
+    "mdd": "1004356",
+    "commonName": "Chinese Shrew Mole",
+    "typeLocality": "Moupin (= Baoxing), Sichuan, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "MNHN-ZM-MO-1870-581 (= MNHN:type:256) (= MNHN \"171\"), MNHN-ZM-MO-1870-583 (= MNHN:type:256a) (= MNHN \"172\")",
+    "authority": "A. Milne-Edwards in A. David, 1871",
+    "originalLink": "https://www.biodiversitylibrary.org/page/13954607",
+    "aliases": [
+      "少齿鼩鼹"
+    ]
+  },
+  {
+    "name": "Urotrichus talpoides",
+    "cn": "日本鼩鼹",
+    "genus": "Urotrichus",
+    "genusCn": "日本鼩鼹属",
+    "sheetRow": 57,
+    "origin": "sheet",
+    "mdd": "1004349",
+    "commonName": "Japanese Shrew Mole",
+    "typeLocality": "\"Kiu-siu [= Kyushu Island],\" Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1843.12.27.6, BMNH:Mamm:1844.2.2.94, RMNH.MAM.16251, RMNH.MAM.16252, RMNH.MAM.16253, RMNH.MAM.16254, RMNH.MAM.39018, RMNH.MAM.39019, RMNH.MAM.39020, RMNH.MAM.39021, RMNH.MAM.39022, RMNH.MAM.39023, RMNH.MAM.39024, RMNH.MAM.39025, RMNH.MAM.39026, RMNH.MAM.39027, RMNH.MAM.39028, RMNH.MAM.39029, RMNH.MAM.39030, RMNH.MAM.39372",
+    "authority": "Temminck, 1841",
+    "originalLink": "https://www.biodiversitylibrary.org/page/16081886",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Urotrichus talpoides",
+      "body": 89.99,
+      "weight": 18.2
+    }
+  },
+  {
+    "name": "Alpiscaptulus medogensis",
+    "cn": "",
+    "genus": "Alpiscaptulus",
+    "genusCn": "高山鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1006519",
+    "commonName": "Medog Mole",
+    "typeLocality": "\"Mt Namjagbarwa, Damu Town, Medog County, south-east Tibet, China (29°44'32\" N, 95°40'59\" E), elevation approximately 3650 m a.s.l.\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 037966",
+    "authority": "Jiang Xuelong & Chen Zhongzheng in Chen Zhongzheng, He Shuiwang, Hu Wenhao, Song Wenyu, Onditi, Li Xueyou, & Jiang Xuelong, 2021",
+    "originalLink": "https://doi.org/10.1093/zoolinnean/zlaa172",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor darwini",
+    "cn": "",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1006995",
+    "commonName": "Darwin's Mole",
+    "typeLocality": "\"Vietnam • ♂; Thanh Hoa Province, Ba Thuoc District, Thanh Son Commune, Pu Luong Nature Reserve; 20°29.01'N, 105°6.11'E; approx. 935 m a.s.l.\"",
+    "countries": [
+      "Vietnam"
+    ],
+    "typeSpecimen": "IBVAST NTS.2024.PL.01",
+    "authority": "Nguyen Truong Son, Bui Tuan Hai, Dau, Phuong Dinh Le, & Yen Huong Vu, 2025",
+    "originalLink": "https://doi.org/10.3897/zookeys.1255.161942",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor ngoclinhensis",
+    "cn": "",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004318",
+    "commonName": "Ngoc Linh Mole",
+    "typeLocality": "2-3 km W of Ngoc Linh Mt, Dac Glei District, Kon Tum Province, Vietnam, 1700-1750 m (15°05´N, 107°57´E).",
+    "countries": [
+      "Vietnam"
+    ],
+    "typeSpecimen": "ZIN 96663",
+    "authority": "Zemlemerova, Bannikova, Lebedev, Rozhnov, & Abramov, 2016",
+    "originalLink": "https://doi.org/10.31610/trudyzin/2016.320.2.193",
+    "aliases": []
+  },
+  {
+    "name": "Euroscaptor subanura",
+    "cn": "",
+    "genus": "Euroscaptor",
+    "genusCn": "长吻鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004321",
+    "commonName": "Vietnamese Mole",
+    "typeLocality": "\"northwestern slope of Tam Dao Mountain (global positioning system: N21°37'52.9\", E105°27'24.0\", 250 m above sea level), near Vuoc Ly Village, Hiep Hoa Commune, Son Duong District, Tuyen Quang Province, Vietnam.\"",
+    "countries": [
+      "Vietnam"
+    ],
+    "typeSpecimen": "IEBR-M1798",
+    "authority": "Kawada, Nguyen Truong Son, & Dang Ngoc Can, 2012",
+    "originalLink": "https://doi.org/10.1644/11-MAMM-A-296.1",
+    "aliases": []
+  },
+  {
+    "name": "Mogera uchidai",
+    "cn": "",
+    "genus": "Mogera",
+    "genusCn": "缺齿鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004329",
+    "commonName": "Senkaku Mole",
+    "typeLocality": "west coast of Uotsuri-jima (= Senkaku Islands), Ryukyu Islands, Japan.",
+    "countries": [
+      "Japan"
+    ],
+    "typeSpecimen": "KUF (number not known)",
+    "authority": "H. Abe, Shiraishi, & S. Arai, 1991",
+    "originalLink": "",
+    "aliases": []
+  },
+  {
+    "name": "Scapanus anthonyi",
+    "cn": "",
+    "genus": "Scapanus",
+    "genusCn": "美洲鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004304",
+    "commonName": "Mexican Mole",
+    "typeLocality": "\"San Pedro Martir Mountains (alt. 7000 ft. [= 2134 m]),\" Baja California, Mexico.",
+    "countries": [
+      "Mexico"
+    ],
+    "typeSpecimen": "AMNH MO-4947, AMNH MS-6313",
+    "authority": "J. A. Allen, 1893",
+    "originalLink": "https://www.biodiversitylibrary.org/page/26897422",
+    "aliases": []
+  },
+  {
+    "name": "Talpa caucasica",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004337",
+    "commonName": "Caucasian Mole",
+    "typeLocality": "Stavropol, Stavropol Krai, Russia.",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "typeSpecimen": "",
+    "authority": "Satunin, 1908",
+    "originalLink": "https://www.biodiversitylibrary.org/page/58466417",
+    "aliases": []
+  },
+  {
+    "name": "Talpa davidiana",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004338",
+    "commonName": "Pere David's Mole",
+    "typeLocality": "Meydanekbez, south-west of Gaziantep, Turkey.",
+    "countries": [
+      "Turkey",
+      "Syria?"
+    ],
+    "typeSpecimen": "MNHN-ZM-MO-1883-469 (= MNHN:type:252) (= MNHN \"219\")",
+    "authority": "A. Milne-Edwards, 1884",
+    "originalLink": "https://www.biodiversitylibrary.org/page/4808417",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa davidiana",
+      "body": 140.0
+    }
+  },
+  {
+    "name": "Talpa hakkariensis",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1006807",
+    "commonName": "Hakkari Mole",
+    "typeLocality": "\"Turkey, Hakkari Province, Cemşililan yaylası c. 8 km NNE of Durankaya, 37°38ʹN, 43°37ʹE, 2700–2980 m.\"",
+    "countries": [
+      "Turkey"
+    ],
+    "typeSpecimen": "OMUS IG/SD 1533",
+    "authority": "Gündüz, Demirtaş, Silsüpür, Özmen, Polly, & Bilton, 2023",
+    "originalLink": "https://doi.org/10.1093/zoolinnean/zlad049",
+    "aliases": []
+  },
+  {
+    "name": "Talpa martinorum",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004341",
+    "commonName": "Martinos' Mole",
+    "typeLocality": "on the edge of a meadow near Zvezdets, Mt Strandzha, Bulgaria.",
+    "countries": [
+      "Bulgaria",
+      "Turkey"
+    ],
+    "typeSpecimen": "ZFMK:Mamm:2017.1149",
+    "authority": "Kryštufek, Nedyalkov, J. J. Astrin, & Hutterer, 2018",
+    "originalLink": "",
+    "aliases": []
+  },
+  {
+    "name": "Talpa occidentalis",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004342",
+    "commonName": "Iberian Mole",
+    "typeLocality": "\"La Granja (Segovia),\" Guadarrama Mountains, central Spain.",
+    "countries": [
+      "Portugal",
+      "Spain"
+    ],
+    "typeSpecimen": "BMNH:Mamm:1914.5.5.2 (= Cabrera collection 122)",
+    "authority": "Cabrera, 1907",
+    "originalLink": "https://www.biodiversitylibrary.org/page/26413453",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa occidentalis",
+      "weight": 49.47
+    }
+  },
+  {
+    "name": "Talpa ognevi",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004343",
+    "commonName": "Ognev's Mole",
+    "typeLocality": "Bakuriani, Borzhomskiy Rayon, Russia.",
+    "countries": [
+      "Georgia",
+      "Turkey",
+      "Armenia?"
+    ],
+    "typeSpecimen": "ZIN S. 13239",
+    "authority": "Stroganov, 1944",
+    "originalLink": "",
+    "aliases": []
+  },
+  {
+    "name": "Talpa stankovici",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1004345",
+    "commonName": "Balkan Mole",
+    "typeLocality": "\"Magarevo Mts. [= Magarevo], Perister [= Pelister Mts], S. Serbia (Macedonia) [= Republic of Macedonia]. Alt. 1000 m.\"",
+    "countries": [
+      "Albania",
+      "Greece",
+      "Montenegro",
+      "North Macedonia",
+      "Kosovo?"
+    ],
+    "typeSpecimen": "ZIN S. 34014",
+    "authority": "V. E. Martino & E. V. Martino, 1931",
+    "originalLink": "https://doi.org/10.2307/1373805",
+    "aliases": [],
+    "pantheria": {
+      "taxon": "Talpa stankovici",
+      "weight": 71.12
+    }
+  },
+  {
+    "name": "Talpa transcaucasica",
+    "cn": "",
+    "genus": "Talpa",
+    "genusCn": "鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1006809",
+    "commonName": "Transcaucasian Mole",
+    "typeLocality": "Voskresenkowa, Kirovakan, Armenia.",
+    "countries": [
+      "Armenia",
+      "Azerbaijan",
+      "Georgia",
+      "Russia",
+      "Turkey"
+    ],
+    "typeSpecimen": "",
+    "authority": "Dal', 1945",
+    "originalLink": "",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus aequodonenia",
+    "cn": "等齿鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "report",
+    "mdd": "1004350",
+    "commonName": "Equivalent-teeth Shrew Mole",
+    "typeLocality": "Luoji Shan Scenic Area, Puge County, south-western Sichuan, China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "SAF LJS027",
+    "authority": "Liu Yang, Liu Shaoying, Sun Zhiyu, Guo Peng, Fan Zhenxin, & R. W. Murphy, 2013",
+    "originalLink": "",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus atronates",
+    "cn": "黑背鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "report",
+    "mdd": "1004352",
+    "commonName": "Black-backed Shrew Mole",
+    "typeLocality": "\"Mu-cheng, Salween drainage, southwestern Yunnan, 7000 feet [= 2134 m] altitude,\" China.",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "AMNH M-44343",
+    "authority": "G. M. Allen, 1923",
+    "originalLink": "https://www.biodiversitylibrary.org/item/170442",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus cinereonates",
+    "cn": "",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1007053",
+    "commonName": "Gray-rumped Shrew Mole",
+    "typeLocality": "\"Chuanzhusi Town, Songpan County, Sichuan Province, China (32.462 ° N, 103.395 ° E; 3,232 m a.s.l.)\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 042984",
+    "authority": "Li Yixian, Song Wenyu, & Jiang Xuelong in Li Yixian, Li Quan, Song Wenyu, Li Xueyou, Onditi, Pei Xiaoxin, Wang Hongjiao, Fu Changkun, Liu Shaoying, Chen Zhongzheng, & Jiang Xuelong, 2026",
+    "originalLink": "https://doi.org/10.1016/j.ympev.2026.108652",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus dabieshanensis",
+    "cn": "大别山鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "report",
+    "mdd": "1006551",
+    "commonName": "Dabie Mountains Shrew Mole",
+    "typeLocality": "\"Foziling Provincial Nature Reserve, Anhui Province, China (N31.119°, E116.245°, altitude 1 064 m a.s.l.).\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "AHUB AE1807FZL007",
+    "authority": "Hu Tingli, Xu Zhen, Zhang Heng, Liu Yingxun, Liao Rui, Yang Guangdao, Sun Ruolei, Shi Jie, Ban Qian, Li Chunlin, Liu Shaoying, & Zhang Baowei, 2021",
+    "originalLink": "https://doi.org/10.24272/j.issn.2095-8137.2020.266",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus fansipanensis",
+    "cn": "番西邦鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "report",
+    "mdd": "1006810",
+    "commonName": "Fansipan Shrew Mole",
+    "typeLocality": "\"Mount Fansipan, Hoang Lien National Park, close to the 2900-m camping station (22°18.804 N and 103°45.92 E), Lao Cai Province, Vietnam.\"",
+    "countries": [
+      "Vietnam"
+    ],
+    "typeSpecimen": "IEBR-M-8101",
+    "authority": "Bui Tuan Hai, Okabe, Le Hoang Tu Linh, Nguyen Thi Ngan, & Motokawa, 2023",
+    "originalLink": "https://doi.org/10.11646/zootaxa.5339.1.3",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus funiushanensis",
+    "cn": "伏牛山鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "report",
+    "mdd": "1006930",
+    "commonName": "Funiushan Shrew Mole",
+    "typeLocality": "\"Yanzishan of Lingbao, Henan Province, China (WGS84 geodetic coordinate system, 34.507647N, 111.095639E, altitude 889.18ma.s.l.)\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "IBE 00300",
+    "authority": "Jiang Haijun & Lu Jiqi in Jiang Haijun, Yang Yaohua, Zhou Yanyan, Tian Jundong, & Lu Jiqi, 2025",
+    "originalLink": "https://doi.org/10.1002/ece3.70928",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus huanggangensis",
+    "cn": "黄岗鼩鼹",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "report",
+    "mdd": "1006811",
+    "commonName": "Huangang Shrew Mole",
+    "typeLocality": "\"Mount Huanggang, Wuyishan National Park, Jiangxi Province, China (27°58'53\"N, 117°47'2.4\"E, altitude 2061 m a.s.l.).\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "AHNU 2022013",
+    "authority": "Chen Zhongzheng, Jiang Xuelong, & Ren Xueyang in Ren Xueyang, Xu Yifan, Li Yixian, Yao Hongfeng, Fang Yi, Khanal, Cheng Lin, Zeng Wei, Jiang Xuelong, & Chen Zhongzheng, 2023",
+    "originalLink": "https://doi.org/10.3897/zookeys.1186.111592",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus leptocranium",
+    "cn": "",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1007054",
+    "commonName": "Slender Skull Shrew Mole",
+    "typeLocality": "\"Mt. Wuding, Pingchuan Town, Binchuan County, Yunnan Province, China (25.874 ° N, 100.755 ° E; 3,194 m a.s.l.)\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 022457",
+    "authority": "Li Yixian & Jiang Xuelong in Li Yixian, Li Quan, Song Wenyu, Li Xueyou, Onditi, Pei Xiaoxin, Wang Hongjiao, Fu Changkun, Liu Shaoying, Chen Zhongzheng, & Jiang Xuelong, 2026",
+    "originalLink": "https://doi.org/10.1016/j.ympev.2026.108652",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus maximus",
+    "cn": "",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1007055",
+    "commonName": "Large Shrew Mole",
+    "typeLocality": "\"Mt. Jiajin, Baoxing County, Sichuan Province, China (30.683 ° N, 102.674 ° E; 2,855 m a.s.l.)\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 028549",
+    "authority": "Li Yixian & Jiang Xuelong in Li Yixian, Li Quan, Song Wenyu, Li Xueyou, Onditi, Pei Xiaoxin, Wang Hongjiao, Fu Changkun, Liu Shaoying, Chen Zhongzheng, & Jiang Xuelong, 2026",
+    "originalLink": "https://doi.org/10.1016/j.ympev.2026.108652",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus ningshanensis",
+    "cn": "",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1007056",
+    "commonName": "Ningshan Shrew Mole",
+    "typeLocality": "\"eastern Qinling, Guanghuojie Town, Ningshan County, Shaanxi Province, China (33.760 ° N, 108.771 ° E; 1,190 m a.s.l.)\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 016111",
+    "authority": "Li Yixian & Jiang Xuelong in Li Yixian, Li Quan, Song Wenyu, Li Xueyou, Onditi, Pei Xiaoxin, Wang Hongjiao, Fu Changkun, Liu Shaoying, Chen Zhongzheng, & Jiang Xuelong, 2026",
+    "originalLink": "https://doi.org/10.1016/j.ympev.2026.108652",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus parvoniger",
+    "cn": "",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1007057",
+    "commonName": "Black Shrew Mole",
+    "typeLocality": "\"Pianma Village, Lushui County, western Yunnan Province, China (25.978 ° N, 98.672 ° E; elevation 3,058 m a.s.l.).\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 042715",
+    "authority": "Li Yixian, Li Quan, & Jiang Xuelong in Li Yixian, Li Quan, Song Wenyu, Li Xueyou, Onditi, Pei Xiaoxin, Wang Hongjiao, Fu Changkun, Liu Shaoying, Chen Zhongzheng, & Jiang Xuelong, 2026",
+    "originalLink": "https://doi.org/10.1016/j.ympev.2026.108652",
+    "aliases": []
+  },
+  {
+    "name": "Uropsilus wulingshanensis",
+    "cn": "",
+    "genus": "Uropsilus",
+    "genusCn": "鼩鼹属",
+    "sheetRow": null,
+    "origin": "mdd",
+    "mdd": "1007058",
+    "commonName": "Wuling Mountains Shrew Mole",
+    "typeLocality": "\"Mt. Fanjing, Jiangkou County, Guizhou Province, China (27.911 ° N, 108.698 ° E; 2,093 m a.s.l.)\"",
+    "countries": [
+      "China"
+    ],
+    "typeSpecimen": "KIZ 042983",
+    "authority": "Li Yixian, Liu Shaoying, & Jiang Xuelong in Li Yixian, Li Quan, Song Wenyu, Li Xueyou, Onditi, Pei Xiaoxin, Wang Hongjiao, Fu Changkun, Liu Shaoying, Chen Zhongzheng, & Jiang Xuelong, 2026",
+    "originalLink": "https://doi.org/10.1016/j.ympev.2026.108652",
+    "aliases": []
+  }
+]

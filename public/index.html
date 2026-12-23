@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1b5c49">
+  <title>鼹鉴 · 鼹科标本鉴定</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/katex.css">
+  <link rel="stylesheet" href="/chat.css">
+  <link rel="icon" href="/mole.png">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap topbar">
+      <a class="brand" href="#identify" aria-label="鼹鉴首页"><span class="mark" data-icon="PawPrint"></span>鼹鉴 <em>Talpidae</em></a>
+      <nav aria-label="主导航">
+        <a href="#chat" data-page="chat"><i data-icon="Bot"></i>对话鉴定</a>
+        <a href="#identify" data-page="identify"><i data-icon="ScanLine"></i>标本鉴定</a>
+        <a href="#library" data-page="library"><i data-icon="BookOpen"></i>物种知识库</a>
+        <a href="#history" data-page="history"><i data-icon="History"></i>鉴定记录</a>
+      </nav>
+      <div class="right-tools"><span class="status" id="status">正在连接</span><button type="button" id="help"><i data-icon="CircleHelp"></i><span>使用说明</span></button></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="chat" class="page" hidden>
+      <div class="titlebar">
+        <div><h1>对话鉴定</h1><p>每件标本一段对话，原图、分析图和问答自动保存到本机浏览器。</p></div>
+        <div class="actions">
+          <button class="secondary" type="button" id="chatHistory"><i data-icon="History"></i>聊天记录</button>
+          <button class="secondary" type="button" id="newChat"><i data-icon="Plus"></i>新标本</button>
+          <button class="primary" type="button" id="chatConfig"><i data-icon="Settings2"></i>API 设置</button>
+        </div>
+      </div>
+      <div class="chat-layout">
+        <section class="panel conversation" aria-label="标本对话">
+          <div class="panel-heading">
+            <div class="chat-heading">
+              <h2><i data-icon="Bot"></i><span id="chatTitle">鼹鉴助手</span></h2>
+              <small id="chatSaveState" role="status" hidden></small>
+            </div>
+            <select id="chatMode" aria-label="对话模式"></select>
+          </div>
+          <div id="chatMessages" role="log" aria-live="polite">
+            <div id="chatWelcome">
+              <img src="/mole.png" alt="鼹鼠博物学插画">
+              <h3>这件标本有哪些线索？</h3>
+              <p class="minor">上传同一标本的多个视角，或先说说采集地和测量值。</p>
+              <div class="chat-starters">
+                <button type="button"><i data-icon="MapPin"></i><span>四川采集，长吻鼹属，头骨最大长 37.4 mm</span><i data-icon="ArrowUpRight"></i></button>
+                <button type="button"><i data-icon="Microscope"></i><span>鼩鼹属，单侧可见上颌 9 枚、下颌 8 枚牙冠</span><i data-icon="ArrowUpRight"></i></button>
+                <button type="button"><i data-icon="ScanEye"></i><span>请放大牙列，在原图标出待复核部位，并对照知识库</span><i data-icon="ArrowUpRight"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="chat-bottom">
+            <div id="chatSaveError" role="alert" class="chat-error" hidden>浏览器无法保存这段对话，请检查存储权限和空间。<button type="button" class="text-button" id="retryChatSave">重试保存</button></div>
+            <p id="chatError" role="alert" hidden></p>
+            <form id="chatComposer">
+              <div id="chatPreview" aria-label="待发送的标本照片" hidden></div>
+              <textarea id="chatText" aria-label="标本描述或问题" rows="2" maxlength="3000" placeholder="说说已知的信息，或继续追问…"></textarea>
+              <div class="between">
+                <input id="chatImage" type="file" hidden multiple accept="image/png,image/jpeg,image/webp">
+                <div id="chatPhotoTools">
+                  <button type="button" id="chatAttach" class="text-button"><i data-icon="ImagePlus"></i>添加照片</button>
+                  <small id="chatPhotoCount" aria-live="polite"></small>
+                </div>
+                <button class="primary" id="chatSend"><i data-icon="SendHorizontal"></i>发送</button>
+                <button class="secondary" type="button" id="chatStop" hidden>停止</button>
+              </div>
+            </form>
+            <p id="chatPrivacy" class="quiet"></p>
+          </div>
+        </section>
+        <aside class="panel chat-notebook">
+          <div class="panel-heading"><h2><i data-icon="NotebookPen"></i>当前标本</h2><small id="clueCount"></small></div>
+          <div class="chat-notes">
+            <h3>已提取线索</h3>
+            <div id="clues"></div>
+            <button type="button" class="text-button" id="importClues"><i data-icon="ClipboardCopy"></i>从鉴定表单带入</button>
+            <button type="button" class="secondary" id="useClues" hidden>在表单中复核<i data-icon="ArrowUpRight"></i></button>
+          </div>
+          <div class="chat-notes" id="chatEvidence"></div>
+        </aside>
+      </div>
+    </section>
+    <section id="chat-history" class="page" hidden>
+      <div class="titlebar">
+        <div><h1>聊天记录</h1><p>对话、原图和分析图保存在当前浏览器，点开可续聊。</p></div>
+        <div class="actions">
+          <a href="#chat" class="secondary"><i data-icon="ArrowLeft"></i>返回对话</a>
+          <button class="primary" type="button" id="archiveNewChat"><i data-icon="Plus"></i>新标本</button>
+        </div>
+      </div>
+      <div class="panel chat-archive">
+        <div class="panel-heading">
+          <div class="searchbox"><i data-icon="Search"></i><input id="chatSearch" type="search" placeholder="搜索标本、地点、物种或对话" aria-label="搜索聊天记录" autocomplete="off"></div>
+          <span class="minor" role="status" id="chatTotal"></span>
+        </div>
+        <div id="chatList"></div>
+      </div>
+    </section>
+    <section id="identify" class="page">
+      <div class="titlebar">
+        <div><h1>鼹科标本鉴定</h1><p>结合地理分布、测量数据和形态特征，推断可能的物种。</p></div>
+        <button class="secondary" type="button" id="reset"><i data-icon="RotateCcw"></i>重新开始</button>
+      </div>
+      <div class="workspace">
+        <form id="sample" class="panel">
+          <div class="panel-heading"><h2><i data-icon="ClipboardList"></i>标本信息</h2>
+            <button type="button" class="subtle" id="settings"><i data-icon="SlidersHorizontal"></i>鉴定设置</button>
+          </div>
+          <div class="inputs">
+            <div class="group start">
+              <div class="grid2">
+                <label><span><i data-icon="MapPin"></i>采集地点</span><input name="location" placeholder="如 四川省宝兴县" maxlength="160" autocomplete="off"></label>
+                <label><span><i data-icon="Network"></i>已知属名</span><select name="genus" id="genus" aria-label="已知属名"><option value="">未知，检索全部属</option></select></label>
+              </div>
+              <button type="button" class="text-button" id="coordToggle" aria-expanded="false"><i data-icon="Plus"></i>经纬度与海拔</button>
+              <div class="grid3 disclosure" id="coords" hidden>
+                <label>纬度 °<input type="number" step="any" name="latitude" min="-90" max="90" placeholder="北纬为正"></label>
+                <label>经度 °<input type="number" step="any" name="longitude" min="-180" max="180" placeholder="东经为正"></label>
+                <label>海拔 m<input type="number" step="any" name="elevation" min="-500" max="9000" placeholder="可选"></label>
+              </div>
+            </div>
+            <div class="group">
+              <div class="group-title"><h3><i data-icon="Ruler"></i>测量数据</h3>
+                <div class="seg" aria-label="长度单位"><button type="button" data-unit="mm" aria-pressed="true">mm</button><button type="button" data-unit="cm" aria-pressed="false">cm</button></div>
+              </div>
+              <div class="grid3 measures" id="measures"></div>
+              <div class="grid3 measures disclosure" id="more" hidden></div>
+              <button type="button" class="text-button" id="moreToggle" aria-expanded="false"><i data-icon="Plus"></i>更多测量项</button>
+              <div class="measure-hint" id="multi" hidden></div>
+            </div>
+            <div class="group">
+              <div class="group-title photo-heading">
+                <h3><i data-icon="Images"></i>标本照片</h3>
+                <span id="imageStatus" class="quiet"></span>
+                <button type="button" id="gptButton" aria-haspopup="dialog" disabled><i data-icon="Sparkles"></i>连接 GPT</button>
+              </div>
+              <input type="file" id="picker" accept="image/png,image/jpeg,image/webp" multiple hidden>
+              <button type="button" class="drop" id="drop">
+                <i data-icon="ImagePlus"></i><span><b>点击上传</b> 或拖拽照片到这里<small>JPG、PNG、WebP，每张 ≤ 8 MB，最多 4 张</small></span>
+              </button>
+              <div id="photos"></div>
+            </div>
+            <details id="dental" class="group">
+              <summary><h3><i data-icon="Microscope"></i>齿式与形态特征</h3><span id="toothCount"></span><i data-icon="ChevronDown"></i></summary>
+              <p class="hint">按同侧完整牙列填写。模糊、遮挡或缺损的牙位可留空。</p>
+              <div class="actions guides">
+                <button type="button" class="text-button" data-guide="teeth" hidden><i data-icon="BookOpen"></i>鼩鼹属齿式检索图</button>
+                <button type="button" class="text-button" data-guide="cusp" hidden><i data-icon="Images"></i>下前臼齿对照图</button>
+              </div>
+              <div id="counts" class="grid3"></div>
+              <div id="traits" class="stack"></div>
+            </details>
+          </div>
+          <div class="submit-area">
+            <div id="caseNote" class="callout" hidden></div>
+            <button type="button" id="visibleOnly" class="text-button" hidden>清除三项齿数假设并重新鉴定</button>
+            <div id="errors" role="alert" hidden></div>
+            <button class="primary wide" id="run" disabled><i data-icon="ScanSearch"></i>开始鉴定</button>
+          </div>
+        </form>
+        <section id="resultPanel" class="panel" aria-label="鉴定结果">
+          <div class="panel-heading"><h2><i data-icon="ScanEye"></i>鉴定结果</h2>
+            <div id="resultTools" hidden><button type="button" class="subtle" id="save"><i data-icon="Save"></i>保存记录</button><button type="button" class="subtle" id="export"><i data-icon="Download"></i>导出</button></div>
+          </div>
+          <div id="welcome">
+            <div class="intro">
+              <img src="/mole.png" alt="鼹鼠博物学风格插画">
+              <h3>从一条线索开始</h3>
+              <p>输入任意一项标本信息，查看候选物种与鉴定依据。</p>
+            </div>
+            <div class="examples">
+              <h3>试试示例标本</h3>
+              <button type="button" data-example="sichuan"><span class="example-icon"><i data-icon="Mountain"></i></span><span><strong>四川长吻鼹属标本</strong><small>采集地点与三视图颅长</small></span><i data-icon="ArrowUpRight"></i></button>
+              <button type="button" data-example="teeth"><span class="example-icon"><i data-icon="Microscope"></i></span><span><strong>鼩鼹属齿式比对</strong><small>可见牙冠与门齿特征</small></span><i data-icon="ArrowUpRight"></i></button>
+            </div>
+          </div>
+          <div id="result" hidden aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+    <section id="library" class="page" hidden></section>
+    <section id="history" class="page" hidden></section>
+    <footer><span id="coverage"></span><button type="button" class="subtle" id="sources"><i data-icon="BookOpenText"></i>数据来源与方法</button></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <div class="panel-heading"><h2 id="modalTitle"></h2><button type="button" aria-label="关闭" class="icon-button" id="close"><i data-icon="X"></i></button></div>
+    <div id="modalContent"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
